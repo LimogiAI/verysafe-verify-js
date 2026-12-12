@@ -19,8 +19,9 @@ this package needs of the API is public at `GET /openapi.json` on the service.
   request with what came back.
 - **Docs change with the code**, in the same pull request: `README.md`, and a
   line under "Unreleased" in `CHANGELOG.md` for anything a user would notice.
-- **No AI attribution** anywhere: not in commits, pull request bodies, code
-  comments or branch names. No `Co-Authored-By` trailer, no "Generated with".
+- **AI attribution stays where the tool put it** in commit messages and pull
+  request bodies. Do not add one by hand, and none in code comments. Never
+  push a `claude/…` branch.
 - **Never a key in the browser half.** The browser half talks to the
   customer's server and to the verifier's keyless relay, and to nothing else.
 
