@@ -11,8 +11,9 @@ agent needs beyond it.
   half talks to one `baseUrl` with the key and gives a page a status only.
 - **Open the pull request and enable auto-merge** (`gh pr merge <n> --auto
   --squash`). The checks are the review, after your own reading of the diff.
-- **No AI attribution** in commits, pull requests, comments or branch names.
-  Never push a `claude/…` branch: branch off with `type/` first.
+- **AI attribution stays where the tool put it** in commit messages and pull
+  request bodies; do not add one by hand; none in code comments (verifier
+  decision 0208). Never push a `claude/…` branch: branch off with `type/` first.
 - **Prove with a browser and a wallet**, not only with tests, and say in the
   pull request what was verified and what was not.
 - The verifier's rules, decisions and API live in the private
